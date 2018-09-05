@@ -12,7 +12,11 @@ From paper[1], one may postulate that temporal reasoning is not essential for ac
 
 The rationale behind 3D design is that motion modeling is a low/mid-level operation that can be implemented via 3D convolutions in the early layers of a network. The second spatiotemporal variant is a > (2+1)D > convolutional block, which explicitly factorizes 3D convolution into two separate and successive operations, a 2D spatial convolution and a 1D temporal convolution.
 
+
+
 The main contribution of this paper is to propose a reconstructed ResNet block for video, named as (2+1)D convolution. The 2D convolution is for spatial processing while the 1D convolution is for the time sequence. The test results show that (2+1)D has a relative better performance than traditional R3D within the same volume of parameters.
+
+![](https://github.com/smallmonkey8/action_recog_infor/blob/master/2+1D.png?raw=true)
 
 And the author also tried to use fine-tuning based on small numbers of frames per clip. for example, the base model is based on 8 frames/per clip, and 32 frames for fine tuning. It will achieve almost the same performance as training on 32 frames directly, but saving much time. 
 
